@@ -1,0 +1,10 @@
+export { default as Home } from './Home'
+export { default as Journey } from './Journey'
+export { default as Timeline } from './Timeline'
+export { default as MythFact } from './MythFact'
+export { default as Flashcards } from './Flashcards'
+export { default as Quiz } from './Quiz'
+export { default as Chat } from './Chat'
+export { default as Analytics } from './Analytics'
+export { default as Resources } from './Resources'
+
